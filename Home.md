@@ -79,7 +79,7 @@
 
 [Experimental Template 2](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&23&34?*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z000/)
 
-|Snakebird Level|Creator|Note|S/V|
+|Snakebird Level|Creator|Note|S|
 |---|:---:|:---:|:---:|
 |[Under Cover](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&11&14?001*80111*W02*5016161000*2600101*30201110140002001*101200210012120111001100*0121*001*001*20/s4?48&49&50&51&52/f1?81/f0?79/s3?34&35&36&37&38/)|[XeroOl](https://github.com/XeroOl)||&#9745;|
 |[Snake Filter](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&19&9?*L04*702112*A016612*001001001*101*0011001*2066*t0*11*00*11*00/b0?61&35/b1?83&74&75/s1?147&146&145&144/s2?138&137&136&135/)|[XeroOl](https://github.com/XeroOl)||&#9745;|
