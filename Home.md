@@ -1,7 +1,5 @@
 # Standard Snakebird Puzzles
 
-[Standard Template](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
-
 |Solution|Creator|Note|
 |---|:---:|:---:|
 |[Disabilities Act](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*10*11*I0111000111*z0*z0*z00001*704*C01*E0122*002211122*00221*401110*910111*z0*M0/s0?323&322&351/s1?43/s2?101&102&131&160&159&158&129&100/f0?130/f1?292/f2?321/#replay=nmGTi8PB&ullurrdllu*1rdrrr1*1lr0urrr1rrr0uurr1rr0ulll1lll0urrrd2d1rr0dr1r0rrd1rr0rr1rr0r1rr0u*0r1*1r0ru)|[thejoshwolfe](https://github.com/thejoshwolfe)|
@@ -85,10 +83,6 @@ ______________________________________
 --------------------------------------
 
 # Experimental Snakebird Puzzles
-
-[Experimental Template 1](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&19&35?*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*B0/)
-
-[Experimental Template 2](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&23&34?*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z000/)
 
 |Solution|Creator|Note|
 |---|:---:|:---:|
