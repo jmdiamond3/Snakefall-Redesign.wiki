@@ -1,4 +1,4 @@
-# Standard Snakebird Puzzles
+# Standard Snakefall Puzzles
 
 |Solution|Creator|Note|
 |---|:---:|:---:|
@@ -71,14 +71,16 @@
 |[Transport](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&20&28?*s01*F0111*101*F0101*101*A0*2101*101*A011011101*101*A01*201*101*A010011101*101*A011011101*101*D011101*101*D011101*101*D011101*101*C0*0101*10*51*22*2101*L01004*K0101*L0101*M02*u0/b0?232/b1?260/s2?288&287/s0?316&315&314&313/s1?344&343&342&341&340/#replay=nmGTi8PB&rrdll1r0l1urr*0ulldd2r1drr2ul0ll2lu*1ld*0rullurururrr1rrr2rr0urruurr2r0r2r0r2r0ru*0lurr2ululur0rr2rurrr0urru*0lurr1u0uru*3l1*4lu*4r0u*3r1rur2u1uu2l1l0r1lld0ur1rr0uu1ulldrdr2u1ur2*1rurr0ulu*1rdddrr1*0ulu*1r*0drr)|[edderiofer, NoHatCoder, & Gooby](http://nohatcoder.dk/snakebird.htm#Alb_rnwk4mQvImxf_EsEmElEic-E25E0iNuCV4MnE-oswHlCcgWuF_oH0gWetFdcwAkqE8EgpcoVRsizGqQmiqL8EEwec4mY_66dD1jD2EC07wkgME41YkD_OFwdAlOf-qXvhV8bnhkI3EkGo-LkFG-bzG0MlMOviElIEupO458oWpAU0qEsMMR4wUOyuEBC1gzlR2I_5Mt5A0HSulgH1ooWx_Es4loHcN43EHuNdK_qchlGP1JfNM3Ms5Mkoywc0im4VuSkyM14)|
 ______________________________________
 
+# Avis Anguis Puzzles
+
 |Solution|Creator|Note|
 |---|:---:|:---:|
-|[Demo](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&27&49?*z0*z0*z0*z0*C0*32*b02*31*Z05002*21*d04001*S0*71*101*R015*61*1011*Q010*61*201*S0*51*3011*Y011*401*R01*201*501*R01*201*501*R0101*001*4011*C0*2100*410110111*401*F0*0100*71*801*H011222*61*801*R0*01*90111*Q0111*h011*h011*h011*z0*t0/b0?800&801/b1?657&660&709&758&807/b2?415&414&317&268/s2?809&810&761&712&663/s1?793&792/s0?751&752/f1?270/f0?368/#replay=nmGTi8PB&urrd*3l1*6r0uru*1rurru1u0r2llulluu*0lddruuru0uullluld*1lul2uldddllu*0lu*0rdrr1l2ul1ll2luuu1l2rrru*2ld1ur2r1r2ruruuuruuur1*3r2u*0r1ululur2rr1rr2ru1u*0rdrrr2u*0rddrrr0d*2r)|Lookup|
-|[Level A](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&12?11*30*11*401110004*10111*6011*6011*6011*001*1011*6011*50111*50111*6011*6011*50111*5011/b0?52&63&62&74&86&98&110&122&134&135&136&137&138&139&140&128&117&92&91&68&67&54/s2?76&64&65&66/f0?101/s1?124&123/)|Lookup|
-|[Level B](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&13?*D04*4011*7011*50*11*40*41*10*61*00111*60111*001100*11*40*11*50*01*0011100*6100*61000111/f0?30/s1?133&132&145&146/s0?136&137/)|Lookup|
-|[Level 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&10&5?*a04414400100/f0?7/s2?26/s1?31&32/s0?38&37&36/)|Lookup|
-|[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&8&7?*9041110111*A01110*D1/s0?9&8&7/s1?11&12/f1?33/f0?29/)|Lookup|
-|[Level 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&12&14?*l01*901*901*9010011*50*11*B01*101*104*010*910*51/s1?47&46&45&44/b0?102&74&58&59&60&61&62/b1?132&118&104&90&76&75&131&129&128&114&100&86&72&73/s0?89&103&117&116/s2?94&95/)|Lookup|
+|[Demo](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&27&49?*z0*z0*z0*z0*C0*32*b02*31*Z05002*21*d04001*S0*71*101*R015*61*1011*Q010*61*201*S0*51*3011*Y011*401*R01*201*501*R01*201*501*R0101*001*4011*C0*2100*410110111*401*F0*0100*71*801*H011222*61*801*R0*01*90111*Q0111*h011*h011*h011*z0*t0/b0?800&801/b1?657&660&709&758&807/b2?415&414&317&268/s2?809&810&761&712&663/s1?793&792/s0?751&752/f1?270/f0?368/#replay=nmGTi8PB&urrd*3l1*6r0uru*1rurru1u0r2llulluu*0lddruuru0uullluld*1lul2uldddllu*0lu*0rdrr1l2ul1ll2luuu1l2rrru*2ld1ur2r1r2ruruuuruuur1*3r2u*0r1ululur2rr1rr2ru1u*0rdrrr2u*0rddrrr0d*2r)|Terzalo|
+|[Level A](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&12?11*30*11*401110004*10111*6011*6011*6011*001*1011*6011*50111*50111*6011*6011*50111*5011/b0?52&63&62&74&86&98&110&122&134&135&136&137&138&139&140&128&117&92&91&68&67&54/s2?76&64&65&66/f0?101/s1?124&123/)|Connorses|
+|[Level B](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&13?*D04*4011*7011*50*11*40*41*10*61*00111*60111*001100*11*40*11*50*01*0011100*6100*61000111/f0?30/s1?133&132&145&146/s0?136&137/)|Connorses|
+|[Level 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&10&5?*a04414400100/f0?7/s2?26/s1?31&32/s0?38&37&36/)|CHz|
+|[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&8&7?*9041110111*A01110*D1/s0?9&8&7/s1?11&12/f1?33/f0?29/)|CHz|
+|[Level 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&12&14?*l01*901*901*9010011*50*11*B01*101*104*010*910*51/s1?47&46&45&44/b0?102&74&58&59&60&61&62/b1?132&118&104&90&76&75&131&129&128&114&100&86&72&73/s0?89&103&117&116/s2?94&95/)|CHz|
 
 --------------------------------------
 
