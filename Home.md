@@ -82,6 +82,21 @@ ______________________________________
 |[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&8&7?*9041110111*A01110*D1/s0?9&8&7/s1?11&12/f1?33/f0?29/#replay=nmGTi8PB&1lu0rddllldrru*0rdll1lu0l1ru0uu1rrr0urrr)|CHz|
 |[Level 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&12&14?*l01*901*901*9010011*50*11*B01*101*104*010*910*51/s1?47&46&45&44/b0?102&74&58&59&60&61&62/b1?132&118&104&90&76&75&131&129&128&114&100&86&72&73/s0?89&103&117&116/s2?94&95/#replay=nmGTi8PB&llddru1u*0lddrrulluruu*3r2ururu1rddr2l1uul2lu*4ldrr0rullu2dr0uruuulluu*5rulul1urruuulu*5lddrrd2u1dluuruul2llur1ur2u1u2l1l0ldl2u0l2r0uruu*2ldd2u0ruu2*0ru0rulluruu*2rddluuu1uurddrrur2*1r1*2r0rd*1r)|CHz|
 
+# GameBoy Puzzles
+
+|Solution|Creator|Note|
+|---|:---:|:---:|
+|[Level 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 4](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 5](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 6](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 7](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 8](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 9](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+|[Level 10](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
+
 --------------------------------------
 
 # Experimental Snakebird Puzzles
