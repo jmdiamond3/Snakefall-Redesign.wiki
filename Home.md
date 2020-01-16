@@ -86,8 +86,8 @@ ______________________________________
 
 |Solution|Creator|Note|
 |---|:---:|:---:|
-|[Level 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/)|||
-|[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&18&20?*z0*B0*11*0011*00*61*0011*00*11*5011*E011*E011*E011*204*7011*E011*P0*11*0011*00*61*0011*00*11*5011*E011*E011*50/f0?128/f1?131/f2?246/f3?253/s0?22&42&62/s5?76&77&57&37/)|||
+|[Level 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&20?*e0*010*01*70*010*01*504*l01*E02*Y0*21*A0*21*g0*61*90*11*B0*11*40/f0?68/f1?94/f2?222/s1?226&225&224/s2?248&247&246&245/#replay=nmGTi8PB&1*1r2urrruuu*0ruuulullddd*6lu*5r1ulluluu2u1r2uuuru1rurul2ururuuu1*7l2u*2ldddrrr*0uruurur*0u*5l1d2lllddd)|||
+|[Level 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&18&20?*z0*B0*11*0011*00*61*0011*00*11*5011*E011*E011*E011*204*7011*E011*P0*11*0011*00*61*0011*00*11*5011*E011*E011*50/f0?128/f1?131/f2?246/f3?253/s0?22&42&62/s5?76&77&57&37/#replay=nmGTi8PB&5*1ld*0lul*0u0*2r5r0u*0l5ullurrd*5ru*5l0llu*0rur5*0lu0rd*0rd*5ruuu5*Aruuu)|||
 |[Level 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&19&20?*z0*Y02002002002*N0*C1*00*C1*00*01*C0*0104*A0*01*C0*01*C0*01*C0*010202020202020202*01*C0*01*C0*01*C0*01*C0/b0?83&63&62&82/s0?21&22&23&24/s3?41&42/)|||
 |[Level 4](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&21?*z0*G01*404*V022*G02*E0*01*J0*51*301000*51*m0*01*C0*01*T0/s2?178&179&180&181&182/s3?118&139&160/f0?151/f1?264/#replay=nmGTi8PB&2lldlddd*0rullull3*2ldldrru*1rdllu*0luur2llluuullluurr3urrulld*1l2*0ulllurrr*0dlddrr3dluururruuururr*0u2*0rurr*0u)|||
 |[Level 5](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&18&20?*u011101*00102*401410001*1020100*0101110*01*5011*10*51001011*801*1011*D0111*501101000*0101*301*10*11*00100011*40111*10*01001*1011*001*301001001101*B0111*801*101110011000*1100*K1/s1?43&42&41/s2?23&22&21/b0?24&44&45&25/f0?123/)|||
