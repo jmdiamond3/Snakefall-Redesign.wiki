@@ -2,7 +2,7 @@
 
 [Standard Template](https://jmdiamond3.github.io/Snakefall-Solutions/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
 
-S/V (Solution/Verified) - A blue checkmark contains the solution, and a black checkmark confirms the level is possible but does not reveal the solution. The absence of a checkmark does not necessarily indicate a solution does not exist.
+S/V (Solution/Verified) - A checkmark confirms the level is solvable, barring any subsequent changes to the level. Most checkmarks are links to solution replays. The absence of a checkmark does not necessarily indicate a solution does not exist.
 
 |Snakebird Level|Creator|Note|S/V|
 |---|:---:|:---:|:---:|
